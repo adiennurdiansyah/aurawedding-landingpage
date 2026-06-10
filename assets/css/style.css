@@ -1,0 +1,159 @@
+/* === DECLARATIONS & BRAND COLORS === */
+:root {
+  --gold: #d4af37;
+  --gold-dark: #aa7c11;
+  --rose-light: #fff5f5;
+  --dark-charcoal: #1a1a1a;
+  --luxury-cream: #faf6f0;
+  --text-muted: #6c757d;
+}
+
+/* === GENERAL STYLES === */
+body {
+  font-family: "Montserrat", sans-serif;
+  color: var(--dark-charcoal);
+  background-color: #ffffff;
+  overflow-x: hidden;
+}
+
+.serif-font {
+  font-family: "Playfair Display", serif;
+}
+
+.gold-text {
+  color: var(--gold) !important;
+}
+
+.bg-rose {
+  background-color: var(--rose-light) !important;
+}
+
+.tracking-widest {
+  letter-spacing: 0.15em;
+}
+
+/* === INTERACTION BUTTONS === */
+.btn-gold {
+  background-color: var(--gold);
+  color: #ffffff;
+  border: 1px solid var(--gold);
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.btn-gold:hover {
+  background-color: var(--gold-dark);
+  border-color: var(--gold-dark);
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+/* === STICKY NAVIGATION === */
+.navbar {
+  background-color: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  transition: all 0.4s ease;
+  padding: 20px 0;
+}
+
+.navbar.scrolled {
+  padding: 12px 0;
+  background-color: #ffffff;
+}
+
+.nav-link {
+  font-weight: 400;
+  color: var(--dark-charcoal) !important;
+  font-size: 0.9rem;
+  text-uppercase: uppercase;
+  letter-spacing: 1px;
+}
+
+.nav-link:hover,
+.hover-gold:hover {
+  color: var(--gold) !important;
+}
+
+/* === HERO ENGINE === */
+.hero-section {
+  height: 100vh;
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
+    url("https://picsum.photos/1920/1080?wedding=0") no-repeat center
+      center/cover;
+}
+
+.max-w-600 {
+  max-width: 600px;
+}
+
+/* === CARDS & COMPONENT DESIGNS === */
+.service-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 30px rgba(212, 175, 55, 0.1) !important;
+}
+
+.icon-box {
+  width: 70px;
+  height: 70px;
+}
+
+/* Pricing Popular Ribbon */
+.border-top-gold {
+  border-top: 5px solid var(--gold) !important;
+}
+
+.ribbon-popular {
+  position: absolute;
+  top: 20px;
+  right: -35px;
+  transform: rotate(45deg);
+  width: 140px;
+  font-size: 0.75rem;
+  padding: 4px 0;
+}
+
+/* === PORTFOLIO MASONRY STYLE === */
+.gallery-item {
+  transition: all 0.4s ease;
+}
+
+.gallery-item img:hover {
+  transform: scale(1.04);
+}
+
+/* === FLOATING ACTION WHATSAPP === */
+.floating-whatsapp {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  background-color: #25d366;
+  color: white;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 32px;
+  z-index: 9999;
+  transition: all 0.3s ease;
+}
+
+.floating-whatsapp:hover {
+  transform: scale(1.1);
+  color: white;
+}
+
+/* === RESPONSIVE FIXES === */
+@media (max-width: 991.98px) {
+  .hero-section h1 {
+    font-size: 2.5rem;
+  }
+  .navbar-collapse {
+    background-color: #ffffff;
+    padding: 20px;
+    margin-top: 15px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
+  }
+}
